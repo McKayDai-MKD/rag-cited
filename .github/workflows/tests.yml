@@ -8,7 +8,10 @@ on:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    # ubuntu-latest has rolled to 26.04, which has no Python 3.9 build
+    # (error: The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04).
+    # 3.9 is still worth verifying, so pin 22.04 rather than dropping it.
+    runs-on: ubuntu-22.04
     strategy:
       fail-fast: false
       matrix:
@@ -18,10 +21,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
-      - name: Show version
+      - name: Python version
         run: python -V
       - name: Unit tests
         run: python -m unittest discover -s tests -v
-
-      - name: Demo / report
+      - name: Evaluation report (30 questions, 3 configs)
         run: python eval/report.py
