@@ -1,5 +1,7 @@
 # rag-cited —— 会指回原文、也会说不知道的 RAG
 
+[![tests](https://github.com/McKayDai-MKD/rag-cited/actions/workflows/tests.yml/badge.svg)](https://github.com/McKayDai-MKD/rag-cited/actions/workflows/tests.yml) [![Python](https://img.shields.io/badge/python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue)](https://github.com/McKayDai-MKD/rag-cited/blob/main/pyproject.toml) [![dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)](https://github.com/McKayDai-MKD/rag-cited) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/McKayDai-MKD/rag-cited/blob/main/LICENSE)
+
 一个最小实现，约 900 行，零第三方依赖。
 
 它只做三件事，但这三件是客户验收 RAG 时真正会问的：
