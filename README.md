@@ -199,6 +199,8 @@ X-01：「会上讨论过把 MOQ 从 1 箱降到半箱，以争取小客户。�
 | [`copilot-mcp`](https://github.com/McKayDai-MKD/copilot-mcp) | **数据的边界**：能看到什么 |
 | [`agent-permission-guard`](https://github.com/McKayDai-MKD/agent-permission-guard) | **流程的边界**：想出来的流程能不能执行 |
 | [`goal-loop-budget`](https://github.com/McKayDai-MKD/goal-loop-budget) | **什么时候停下来问人** |
+| [`fsm-replay-limits`](https://github.com/McKayDai-MKD/fsm-replay-limits) | **存档能撑住多少次改动** |
+| [`agent-pitfalls`](https://github.com/McKayDai-MKD/agent-pitfalls) | **一定会撞上的故障集** |
 
 ---
 
